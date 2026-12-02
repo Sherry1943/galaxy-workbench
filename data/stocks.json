@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-01 10:31:10",
+  "updated_at": "2026-12-02 08:36:34",
   "data": [
     {
       "name": "贵州茅台",
       "code": "sh600519",
-      "price": 1481.06,
-      "change_pct": 1.06,
+      "price": 1481.78,
+      "change_pct": 0.05,
       "direction": "up"
     },
     {
       "name": "宁德时代",
       "code": "sz300750",
-      "price": 220.0,
-      "change_pct": 0.55,
-      "direction": "up"
+      "price": 212.8,
+      "change_pct": -3.27,
+      "direction": "down"
     },
     {
       "name": "中国平安",
       "code": "sh601318",
-      "price": 56.2,
-      "change_pct": 0.72,
-      "direction": "up"
+      "price": 55.56,
+      "change_pct": -1.14,
+      "direction": "down"
     },
     {
       "name": "中际旭创",
       "code": "sz300308",
-      "price": 494.81,
-      "change_pct": -7.02,
+      "price": 494.61,
+      "change_pct": -0.04,
       "direction": "down"
     },
     {
       "name": "德明利",
       "code": "sz001309",
-      "price": 192.12,
-      "change_pct": 1.03,
+      "price": 195.06,
+      "change_pct": 1.53,
       "direction": "up"
     },
     {
       "name": "浦发银行",
       "code": "sh600000",
       "price": 10.26,
-      "change_pct": 0.29,
+      "change_pct": 0.0,
       "direction": "up"
     }
   ]
