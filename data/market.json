@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-14 22:10:55",
+  "updated_at": "2026-12-15 16:34:29",
   "data": [
     {
       "name": "上证指数",
       "code": "sh000001",
-      "price": 3632.585,
-      "change": 3.4871,
-      "change_pct": 0.1,
-      "direction": "up"
+      "price": 3627.5643,
+      "change": -5.0207,
+      "change_pct": -0.14,
+      "direction": "down"
     },
     {
       "name": "深证成指",
       "code": "sz399001",
-      "price": 10748.88,
-      "change": 64.521,
-      "change_pct": 0.6,
+      "price": 10771.87,
+      "change": 22.99,
+      "change_pct": 0.21,
       "direction": "up"
     },
     {
       "name": "创业板指",
       "code": "sz399006",
-      "price": 2322.64,
-      "change": 5.683,
-      "change_pct": 0.25,
+      "price": 2329.16,
+      "change": 6.518,
+      "change_pct": 0.28,
       "direction": "up"
     },
     {
       "name": "科创50",
       "code": "sh000688",
-      "price": 1333.1239,
-      "change": -14.8499,
-      "change_pct": -1.1,
-      "direction": "down"
+      "price": 1343.804,
+      "change": 10.6801,
+      "change_pct": 0.8,
+      "direction": "up"
     }
   ]
 }
